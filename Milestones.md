@@ -13,26 +13,26 @@ We have created [teams](https://github.com/hielsnoppe/edu-aim1/wiki/Teams).
 
 Everybody:
 
-[ ] See the [Teams](https://github.com/hielsnoppe/edu-aim1/wiki/Teams) page.
-    If you are not assigned to a team, yet, please assign yourself to one of the free slots.
-[ ] Install [Node.js](https://nodejs.org/en/)
-[ ] Install [npm](https://www.npmjs.com/) and [bower](http://bower.io/)
+* [ ] See the [Teams](https://github.com/hielsnoppe/edu-aim1/wiki/Teams) page.
+  If you are not assigned to a team, yet, please assign yourself to one of the free slots.
+* [ ] Install [Node.js](https://nodejs.org/en/)
+* [ ] Install [npm](https://www.npmjs.com/) and [bower](http://bower.io/)
   
 Members of backend team:
 
-[ ] Clone the [main repository](https://github.com/hielsnoppe/edu-aim1)
-[ ] Run "npm install" to install the dependencies
-[ ] Run "grunt" to try out the application (http://localhost:3000)
+* [ ] Clone the [main repository](https://github.com/hielsnoppe/edu-aim1)
+* [ ] Run "npm install" to install the dependencies
+* [ ] Run "grunt" to try out the application (http://localhost:3000)
   
 Members of frontend team:
 
-[ ] Clone the [app repository](https://github.com/hielsnoppe/edu-aim1-app)
-[ ] Run "npm install" and "bower install" to install the dependencies
-[ ] Run "gulp watch" to try out the application
+* [ ] Clone the [app repository](https://github.com/hielsnoppe/edu-aim1-app)
+* [ ] Run "npm install" and "bower install" to install the dependencies
+* [ ] Run "gulp watch" to try out the application
 
 Members of information retrieval teams:
 
-[ ] Find data sources that we can get information from and write a short description for each to the [Data sources](https://github.com/hielsnoppe/edu-aim1/wiki/Teams) page.
+* [ ] Find data sources that we can get information from and write a short description for each to the [Data sources](https://github.com/hielsnoppe/edu-aim1/wiki/Teams) page.
 
 # [Week 3 (January 19)](https://github.com/hielsnoppe/edu-aim1/milestones/Week%203)
 
