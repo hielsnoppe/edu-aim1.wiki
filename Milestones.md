@@ -2,6 +2,13 @@ See also the [milestone overview](https://github.com/hielsnoppe/edu-aim1/milesto
 
 # Kick Off (January 5)
 
+We have decided on the general structure of the application and technologies that we want to use:
+
+* A mobile application based on Ionic Framework as a frontend
+* A server application based on MEAN (with the A being part of the frontend) as a backend
+
+We have created [teams](https://github.com/hielsnoppe/edu-aim1/wiki/Teams).
+
 # [Week 2 (January 12)](https://github.com/hielsnoppe/edu-aim1/milestones/Week%202)
 
 # [Week 3 (January 19)](https://github.com/hielsnoppe/edu-aim1/milestones/Week%203)
