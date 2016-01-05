@@ -21,14 +21,14 @@ Everybody:
 Members of backend team:
 
 * [ ] Clone the [main repository](https://github.com/hielsnoppe/edu-aim1)
-* [ ] Run "npm install" to install the dependencies
-* [ ] Run "grunt" to try out the application (http://localhost:3000)
+* [ ] Run `npm install` to install the dependencies
+* [ ] Run `grunt` to try out the application (http://localhost:3000)
   
 Members of frontend team:
 
 * [ ] Clone the [app repository](https://github.com/hielsnoppe/edu-aim1-app)
-* [ ] Run "npm install" and "bower install" to install the dependencies
-* [ ] Run "gulp watch" to try out the application
+* [ ] Run `npm install` and `bower install` to install the dependencies
+* [ ] Run `gulp watch` to try out the application
 
 Members of information retrieval teams:
 
