@@ -4,8 +4,8 @@ See also the [milestone overview](https://github.com/hielsnoppe/edu-aim1/milesto
 
 We have decided on the general structure of the application and technologies that we want to use:
 
-* A mobile application based on Ionic Framework as a frontend
-* A server application based on MEAN (with the A being part of the frontend) as a backend
+* A mobile application based on [Ionic Framework](http://ionicframework.com/) as a frontend
+* A server application based on [MEAN.JS](http://meanjs.org/) (with the A being part of the frontend) as a backend
 
 We have created [teams](https://github.com/hielsnoppe/edu-aim1/wiki/Teams).
 
