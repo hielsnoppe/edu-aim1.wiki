@@ -1,10 +1,6 @@
-Please collect information on data sources here.
+Please collect information on data sources here. Write a short description including a link to more information, preferably official documentation.
 
 # Transit
-
-## Name
-
-Short description including link to more information, preferably official documentation
 
 # Restaurants
 
