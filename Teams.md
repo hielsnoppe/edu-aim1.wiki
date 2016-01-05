@@ -25,10 +25,14 @@ Congratulations to those wearing a :bowtie:: You are the team leads and as such 
 ### Cinema
 
 * Dorothea :bowtie: 
+* open
+* open
 
 ## Optimization
 
 * Ricardo
+* open
+* open
 
 # Documentation
 
