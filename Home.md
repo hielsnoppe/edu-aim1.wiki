@@ -1,1 +1,1 @@
-Welcome to the edu-aim1 wiki!
+Use this wiki to store information on our project for reference. Use [Slack](https://aim1project.slack.com) to discuss.
