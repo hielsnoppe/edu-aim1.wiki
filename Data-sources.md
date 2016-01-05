@@ -1,11 +1,11 @@
 Please collect information on data sources here.
 
-= Transit
+# Transit
 
-== Name
+## Name
 
 Short description including link to more information, preferably official documentation
 
-= Restaurants
+# Restaurants
 
-= Cinema / Movies
+# Cinema / Movies
