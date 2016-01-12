@@ -6,8 +6,9 @@ Please collect information on data sources here. Write a short description inclu
 
 # Cinema / Movies
 
-* [The movie DB](https://www.themoviedb.org/documentation/api) provides general movie infos
-* [Google](http://www.google.de/movies?near=Berlin) has information on real showings. Here is the question how we can get a JSON / XML result. This may be possible by using Google Custom Search. But I am not sure and there is also a premium version of GCS.
+* [The movie DB](https://www.themoviedb.org/documentation/api) provides general movie infos. Limitation: an account on the website is needed.
+* [Google](http://www.google.de/movies?near=Berlin) has information on real showings. The HTML result can be parsed using a PHP script (Example using http://simplehtmldom.sourceforge.net/). 
+* [OMDB API] (http://www.omdbapi.com) is an open source movie information database, there is no need to create an account to use APIs.
 
 # Theater
 
