@@ -15,10 +15,11 @@ Congratulations to those wearing a :bowtie:: You are the team leads and as such 
 * Ishan
 * Paul :bowtie: 
 * Rafiullah
+* Saiful
 
 ### Restaurants
 
-* N.N
+* Ye
 * Nidhi :bowtie: 
 * Yichen
 
@@ -26,12 +27,12 @@ Congratulations to those wearing a :bowtie:: You are the team leads and as such 
 
 * Dorothea :bowtie: 
 * Andisa
-* N.N.
+* Anne-Katrin
 
 ## Optimization
 
 * Ricardo
-* N.N.
+* Muamen
 * N.N.
 * N.N.
 
@@ -39,15 +40,5 @@ Congratulations to those wearing a :bowtie:: You are the team leads and as such 
 
 * Niels :bowtie: 
 * Everybody
-
-# Not yet assigned
-
-* Anne-Kathrin
-* Alejandro
-* Haneen
-* Muamen
-* Saiful
-* Steffi
-* Ye
 
 Missing your name? Add it.
