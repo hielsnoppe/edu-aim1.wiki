@@ -19,26 +19,23 @@ Congratulations to those wearing a :bowtie:: You are the team leads and as such 
 
 ### Restaurants
 
-* Ye
 * Nidhi :bowtie: 
+* Ye
 * Yichen
 
 ### Cinema
 
-* Dorothea :bowtie: 
 * Andisa
-* Anne-Katrin
+* Dorothea :bowtie: 
 
 ## Optimization
 
-* Ricardo
+* Anne-Katrin
 * Muamen
-* N.N.
-* N.N.
+* Niels
+* Ricardo
 
 # Documentation
 
-* Niels :bowtie: 
 * Everybody
-
-Missing your name? Add it.
+* Niels :bowtie: 
