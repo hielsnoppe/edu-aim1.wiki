@@ -18,14 +18,14 @@ Congratulations to those wearing a :bowtie:: You are the team leads and as such 
 
 ### Restaurants
 
-* Andisa
+* N.N
 * Nidhi :bowtie: 
 * Yichen
 
 ### Cinema
 
 * Dorothea :bowtie: 
-* N.N.
+* Andisa
 * N.N.
 
 ## Optimization
