@@ -2,7 +2,7 @@ Please collect information on data sources here. Write a short description inclu
 
 # Transit
 
-* [Google Transit](https://developers.google.com/transit/) The General Transit Feed Specification (GTFS) defines a common format for public transportation schedules and associated geographic information. GTFS "feeds" allow public transit agencies to publish their transit data and developers to write applications that consume that data in an interoperable way.
+* [Google Transit](https://developers.google.com/transit/) The General Transit Feed Specification (GTFS) defines a common format for public transportation schedules and associated geographic information. GTFS "feeds" allow public transit agencies to publish their transit data and developers to write applications that consume that data in an interoperable way. For data on Berlin public transport see http://www.vbb.de/de/datei/GTFS_VBB_Dez2015_Dez2016.zip
 
 * [kr1sp1n/bvg-api](https://github.com/kr1sp1n/bvg-api) is an inofficial API for the BVG (Berlin Public Transportation Services) written for node.js
 
