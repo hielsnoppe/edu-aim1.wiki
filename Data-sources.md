@@ -11,6 +11,7 @@ http://tour-pedia.org/about/datasets.html
 
 https://developer-tripadvisor.com/content-api/documentation/location-restaurants/
 Call the API with the unique ID for a destination. The response will provide a maximum list of top 10 restaurants along with data for each restaurant in the list. Alternatively, call the API with a comma-separated list of restaurant location ids, get data for the restaurants in your list.
+The API looks promising, but we will probably not get an API key. They [explicitly state](https://developer-tripadvisor.com/content-api/request-api-access/) that they do not provide acess for academic research. :disappointed: 
 
 http://openmenu.org/api/docs/restaurant.php
 The OpenMenu Restaurant API lets you search for restaurants based on a restaurant name, phone number of OpenMenu ID
