@@ -7,14 +7,16 @@ Please collect information on data sources here. Write a short description inclu
 * [kr1sp1n/bvg-api](https://github.com/kr1sp1n/bvg-api) is an inofficial API for the BVG (Berlin Public Transportation Services) written for node.js
 
 # Restaurants
-http://tour-pedia.org/about/datasets.html
 
-https://developer-tripadvisor.com/content-api/documentation/location-restaurants/
-Call the API with the unique ID for a destination. The response will provide a maximum list of top 10 restaurants along with data for each restaurant in the list. Alternatively, call the API with a comma-separated list of restaurant location ids, get data for the restaurants in your list.
-The API looks promising, but we will probably not get an API key. They [explicitly state](https://developer-tripadvisor.com/content-api/request-api-access/) that they do not provide acess for academic research. :disappointed: 
+* [Google Places API](https://developers.google.com/places/) Please have a look, it also has JavaScript bindings.
 
-http://openmenu.org/api/docs/restaurant.php
-The OpenMenu Restaurant API lets you search for restaurants based on a restaurant name, phone number of OpenMenu ID
+* [TourPedia](http://tour-pedia.org/about/datasets.html) Open, academic-related project. The API is somewhat difficult to handle, though, since it has no "limit" parameter. Thus it returns all matching data at once. I did `kill -9` the `curl` process after some minutes of JSON filling my console...
+
+* [TripAdvisor](https://developer-tripadvisor.com/content-api/documentation/location-restaurants/) 
+  Call the API with the unique ID for a destination. The response will provide a maximum list of top 10 restaurants along with data for each restaurant in the list. Alternatively, call the API with a comma-separated list of restaurant location ids, get data for the restaurants in your list.
+  The API looks promising, but we will probably not get an API key. They [explicitly state](https://developer-tripadvisor.com/content-api/request-api-access/) that they do not provide acess for academic research. :disappointed: 
+
+* [OpenMenu](http://openmenu.org/api/docs/restaurant.php) The OpenMenu Restaurant API lets you search for restaurants based on a restaurant name, phone number of OpenMenu ID
 
 # Cinema / Movies
 
