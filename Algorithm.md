@@ -206,13 +206,23 @@ Views 1 through 4 are aligned in a sequence. View 5 acts as a detail view for in
 that is displayed in condensed form in view 1. View 6 acts as a detail view for information 
 that is displayed in condensed form in views 2 and 5. 
 
+[[img/view1.png]]
+
 Figure 5.1: View “Plan your day” 
+
+[[img/view2.png]]
 
 Figure 5.2: View “Activity preferences” 
 
+[[img/view3.png]]
+
 Figure 5.3: View “Activity property preferences” 
 
+[[img/view4.png]]
+
 Figure 5.4: View “Transport and general preferences” 
+
+[[img/view5.png]]
 
 Figure 5.5: View “Pick your schedule” 
 
