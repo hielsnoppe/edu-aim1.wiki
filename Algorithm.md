@@ -233,4 +233,80 @@ property specifications can be given. Properties should be defined from a users 
 instead of a data modelling perspective. For example it might make sense to store an 
 activities start and end time for computation, but a meaningful property from a users 
 perspective with the aim to calculate e.g. the cost of a transit activity duration might be 
-better. Of course this can be implemented as a virtual property that is populated at run­time. 
+better. Of course this can be implemented as a virtual property that is populated at run­time.
+
+## Property specifications for activities from class diagram
+**Cinema**: 
+- name
+- telephone number
+- **movie:** 
+- movieID
+- movieName
+- cast
+- director
+- year
+- duration
+- genre
+- ageRestriction
+- country
+- releaseDate
+- rating
+- trailerURL
+- comments
+- **showing:** 
+- availableSeats
+- showingLanguage
+- hasBreak
+- ticketPrice
+- ticketDiscount
+- ticketClientType
+
+**Restaurant:**
+- name
+- telephoneNumber
+- reservationRequirement
+- restaurantRating
+- priceRange
+- cuisine
+- restaurantType
+- wifiAvailable
+- restaurantReviews
+- **specialEvent:**
+- events
+- eventDescription
+- active
+
+**Museum:** 
+- name 
+- telephoneNumber
+- type
+- language
+- averageVisitTime
+- accessibility
+- **specialEvent:**
+- events
+- eventDescription
+- active
+
+**Opera/Theatre:** 
+- name 
+- telephoneNumber
+- **operaPlay:**
+- composer
+- director
+- **theatrePlay:**
+- author
+- director
+- intendedAudience
+- **creativeWork:**
+- title
+- about
+- aggregateRating
+- genre
+- **showing:**
+- availableSeats
+- showingLanguage
+- hasBreak
+- ticketPrice
+- ticketDiscount
+- ticketClientType
