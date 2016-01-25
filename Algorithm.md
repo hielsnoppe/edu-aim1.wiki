@@ -339,4 +339,4 @@ Because the transportation steps are claculated independently, there is no overa
 ##critic##
 In the first step there are also 5 certain restaurants chosen that limit the range of the possible retaurants that can be combined with the cinemas. There might be another restaurant with a very high individual benefit for the user that creates (in combination with a worse cinema) a higher overall benefit for the user. 
 Facing the complexity of an algorithm that takes into account every single combination of one activties with 1..n other activities we decided to do the "cut" of the frist five choices anyway, because we do not have the capacity for such complex calculations.  
-![](file:///C:/Users/Anne/Downloads/Unbenanntes%20Diagramm%20(2).pdf)
+
