@@ -341,3 +341,4 @@ In the first step there are also 5 certain restaurants chosen that limit the ran
 Facing the complexity of an algorithm that takes into account every single combination of one activties with 1..n other activities we decided to do the "cut" of the frist five choices anyway, because we do not have the capacity for such complex calculations.  
 
 [Decision-Tree](https://www.draw.io/#G0Bzl4bpKbQuXiVl9BTXlPb096ZW8)
+![decision tree](file:///C:/Users/Anne/Downloads/Unbenanntes%20Diagramm%20(2).pdf)
