@@ -310,3 +310,34 @@ better. Of course this can be implemented as a virtual property that is populate
 - ticketPrice
 - ticketDiscount
 - ticketClientType
+
+
+#ALGORITHM#
+
+##Plan a schedule#'
+
+###activities###
+At the beginning the user can chose properties, to set the filter possibilities for the activities. 
+Every property of an activity can be used as a filter criteria.
+After setting the filters the user enters 1..n activities he wants to do in his schedule. 
+The activities are already in the right order and every activity has a chosen set of filter properties. 
+A value can be assigned to every filter property, so only the activities with the desired criteria are shown. 
+Additionally every property is weighted, which means the user can assign a number to every property value. The higher the number the higher the individual benefit for the user (group).
+
+After all values and numbers are added the algorithm starts to search for activities. 
+In the first step a list of all cinemas is scanned and cinemas that meet the applied criteria of the filters are listed. This list of cinemas that do meet the criteria is now ordered. The order depends on the individual benefit the user gets from visiting this cinema. So the cinema on position 1 has the hightest benefit for the user,...
+Now the top 5 cinemas are chosen from the list. They build the foundation for the further calcutaion of the schedule to reduce the complexity of the optimization algorithm. 
+
+Now every single one the five selected cinemas serves a start point for the further search for a suitable restaurant. 
+The cinema on pistion 1 is set as a start point and the given criteria are applied to find the restaurants that meet the filter criteria. Now the restaurants are ordered, and the five with the highest individual benefit for the user are selected. Now there are five schedule possibilities which combine the first cinema choice with the five best restaurant choices for the first cinema. The same procedure is applied to filter and order the five best restaurant possibilities for cinema 2,3,4 and 5. At the end there are 25 possible schedule suggestions from which the user can chose. 
+
+###transportation###
+In the first step there is a the same starting point for every choice of activity 1. So there is a calculation of the distance,... from the starting point to the single cinemas that exist in Berlin and meet the criteria. 
+In the second step different start points need to be set, because there are 5 different cinema possibilites. Now there are again 25 routes calculated that lead from 5 different start points to 25 different end points. 
+Because the transportation steps are claculated independently, there is no overall route for a schedule but just the different ways from one activity to another. 
+
+##critic##
+In the first step there are also 5 certain restaurants chosen that limit the range of the possible retaurants that can be combined with the cinemas. There might be another restaurant with a very high individual benefit for the user that creates (in combination with a worse cinema) a higher overall benefit for the user. 
+Facing the complexity of an algorithm that takes into account every single combination of one activties with 1..n other activities we decided to do the "cut" of the frist five choices anyway, because we do not have the capacity for such complex calculations.  
+
+
